@@ -5276,10 +5276,10 @@ const BANK = [
   { id: 723, topic: 'bank', difficulty: 'متقدم', slide: 'Bank Q23',
     q: 'Which component of a network is responsible for assigning IP addresses to devices and translating domain names to IP addresses?',
     options: ['Switch', 'Hub', 'DNS Server', 'Router'],
-    answer: 2,
+    answer: 3,
     hint: 'السؤال بيخلط بين وظيفتين: توزيع العناوين (DHCP) وترجمة الأسماء (DNS).',
-    expEn: 'DNS translates domain names into IP addresses. Assigning IP addresses is DHCP, which usually runs inside the router; a home router therefore performs both, but the option that answers "translating domain names" is the DNS server.',
-    expAr: 'الـ DNS server هو اللي بيترجم أسماء الدومينات لعناوين IP. أما توزيع العناوين على الأجهزة فده شغل الـ DHCP، واللي عادةً شغال جوه الراوتر. السؤال بيخلط الوظيفتين، والإجابة المعلّمة في البنك هي DNS Server، وده اللي بيجاوب على جزء "ترجمة الأسماء". خد بالك: في نسخة السؤال اللي في الفينال الإجابة المتوقعة كانت Router لأنه بيعمل الاتنين.' },
+    expEn: 'A router (with its built-in DHCP server and DNS relay) assigns IP addresses to the devices on its network and resolves domain names for them, so it does both jobs.',
+    expAr: 'الراوتر هو اللي بيوزع عناوين IP على أجهزة الشبكة (عن طريق DHCP جواه) وبيشتغل كـ DNS relay بيحوّل الأسماء لعناوين. الـ DNS server لوحده بيترجم الأسماء بس ومش بيوزع عناوين، والـ DHCP لوحده بيوزع بس، فاللي بيعمل الاتنين في شبكة عادية هو الراوتر، فالإجابة (d).' }
   { id: 724, topic: 'bank', difficulty: 'متقدم', slide: 'Bank Q24',
     q: 'This version of http requires separate TCP connections for each object to be downloaded from a web site.',
     options: ['HTTP/1.1', 'HTTP/3', 'HTTP/1.2', 'HTTP/1'],
